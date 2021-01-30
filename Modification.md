@@ -13,6 +13,7 @@ To create a modification, you will definitely need to load textures, sprites, so
 * Modification.LoadSound(string Path)
 
 These methods should be accessed through a modification instance.
+
 Example: 
 `
 ModAPI.Modification Modification = new ModAPI.Modification("Test Item", "Brick");
