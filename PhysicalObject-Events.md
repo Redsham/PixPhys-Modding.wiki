@@ -5,9 +5,8 @@ PhysicalObject has multiple events.
 * `OnEndUse` - Called when the object ends.
 
 Example:
-`
-gameObject.GetComponent<PhysicalObject>().OnUse += () =>
+
+`gameObject.GetComponent<PhysicalObject>().OnUse += () =>
 {
 Debug.Log("Use");
-};
-`
+};`
