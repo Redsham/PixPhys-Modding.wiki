@@ -8,7 +8,7 @@ In the modification, you should pass the name of the object and the object on th
 ## Modification tools
 
 To create a modification, you will definitely need to load textures, sprites, sounds. For this, the following methods were created:
-* Modification.LoadSprite(string Path, int PixelPerUnit, Filter filterMode)
+* Modification.LoadSprite(string Path, int PixelsPerUnit, Filter filterMode)
 * Modification.LoadTexture(string Path, Filter filterMode)
 * Modification.LoadSound(string Path)
 
