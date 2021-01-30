@@ -1,5 +1,5 @@
 PhysicalObject has multiple events.
 
-* `OnUse`
-* `OnUseUpdate`
-* `OnEndUse`
+* `OnUse` - Called when the object is being used.
+* `OnUseUpdate` - Called every frame when the object is in use.
+* `OnEndUse` - Called when the object ends.
