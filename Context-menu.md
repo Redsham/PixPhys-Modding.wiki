@@ -5,8 +5,7 @@ Method for adding a new button to the context menu:
 PhysicalObject.DefaultButtons.Add(new ContextMenuButton);
 ```
 
-**Example:**
-
+### Example
 ```css
 gameObject.GetComponent<PhysicalObject>().DefaultButtons.Add(new ContextMenuButton("Test button", () =>
 {
@@ -15,13 +14,12 @@ gameObject.GetComponent<PhysicalObject>().DefaultButtons.Add(new ContextMenuButt
 ```
 
 # ContextMenuButton
-
+Class:
 ```cs
 ContextMenuButton(string newTitle, Action newActions);
 ```
 
-**Example:**
-
+### Example
 ```cs
 ContextMenuButton button = new ContextMenuButton("Test button", () =>
 {
