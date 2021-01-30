@@ -1,5 +1,3 @@
-# Notification Class.
-
 Function for creating a new notification:
 
 ```cs
