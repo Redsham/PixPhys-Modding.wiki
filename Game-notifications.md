@@ -14,7 +14,7 @@ Notify types:
 ```
 
 ### Example
+
 ```cs
 Notification.Controller.New("Hello world!", Notify.NotifyType.Message);
-``
-***
+```
