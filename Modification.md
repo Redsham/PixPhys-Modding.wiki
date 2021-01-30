@@ -17,6 +17,6 @@ These methods should be accessed through a modification instance.
 
 Example: 
 `
-ModAPI.Modification Modification = new ModAPI.Modification("Test Item", "Brick");
+Modification Modification = new Modification("Test Item", "Brick");
 Sprite sprite = Modification.LoadSprite("ItemSprite.png", 10, FilterMode.Point);
 `
