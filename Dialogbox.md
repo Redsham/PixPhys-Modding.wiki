@@ -4,9 +4,9 @@ DialogController.main.Show(string Title, DialogButton[] Buttons, DialogType type
 ```
 Getting entered variables:
 ```cs
-DialogController.main.FieldString //Get string
-DialogController.main.FieldColor //Get color
-DialogController.main.FieldKey //Get key
+DialogController.main.FieldString     //Get string
+DialogController.main.FieldColor      //Get color
+DialogController.main.FieldKey        //Get key
 ```
 
 Standard color for the color picker.
