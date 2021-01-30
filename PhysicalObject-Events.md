@@ -6,7 +6,7 @@ PhysicalObject has multiple events.
 
 Example:
 `
-Instance.GetComponent<PhysicalObject>().OnUse += () =>
+gameObject.GetComponent<PhysicalObject>().OnUse += () =>
 {
 Debug.Log("Use");
 };
