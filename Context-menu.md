@@ -8,7 +8,10 @@ PhysicalObject.DefaultButtons.Add(new ContextMenuButton);
 **Example:**
 
 ```css
-gameObject.GetComponent<PhysicalObject>().DefaultButtons.Add(new ContextMenuButton("Test button", () => { Debug.Log("Hello world!"); }));
+gameObject.GetComponent<PhysicalObject>().DefaultButtons.Add(new ContextMenuButton("Test button", () =>
+{
+  Debug.Log("Hello world!");
+}));
 ```
 
 # ContextMenuButton
@@ -20,5 +23,8 @@ ContextMenuButton(string newTitle, Action newActions);
 **Example:**
 
 ```cs
-ContextMenuButton button = new ContextMenuButton("Test button", () => { Debug.Log("Hello world!"); } );
+ContextMenuButton button = new ContextMenuButton("Test button", () =>
+{
+  Debug.Log("Hello world!");
+});
 ```
