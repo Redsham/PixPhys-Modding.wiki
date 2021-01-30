@@ -11,6 +11,7 @@ To create a modification, you will definitely need to load textures, sprites, so
 * Modification.LoadSprite(string Path, int PixelsPerUnit, Filter filterMode)
 * Modification.LoadTexture(string Path, Filter filterMode)
 * Modification.LoadSound(string Path)
+* Modification.CreatePhysicalObject(string name, Sprite sprite)
 
 These methods should be accessed through a modification instance.
 
