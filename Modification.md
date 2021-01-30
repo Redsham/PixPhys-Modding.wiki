@@ -23,4 +23,4 @@ Use this code:
 This function returns the GameObject.
 
 Example:
-* `mod.CreatePhysicalObject("New spawned brick", mod.LoadSprite("TestSprite.png", 10, FilterMode.Point));`
+* `mod.CreatePhysicalObject("New spawned brick", mod.LoadSprite("NewBrickSprite.png", 10, FilterMode.Point));`
