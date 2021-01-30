@@ -5,3 +5,4 @@ Welcome to the PixPhys-Modding wiki!
 * [Modification](https://github.com/CrazyStudios-Hub/PixPhys-Modding/wiki/Modification)
 * [Game notifications](https://github.com/CrazyStudios-Hub/PixPhys-Modding/wiki/Game-notifications)
 * [PhysicalObject Events](https://github.com/CrazyStudios-Hub/PixPhys-Modding/wiki/PhysicalObject-Events)
+* [Utilities](https://github.com/CrazyStudios-Hub/PixPhys-Modding/wiki/Utilities)
