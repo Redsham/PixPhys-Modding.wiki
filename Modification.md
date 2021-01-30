@@ -11,3 +11,10 @@ To create a modification, you will definitely need to load textures, sprites, so
 * Modification.LoadSprite(string Path, int PixelPerUnit, Filter filterMode)
 * Modification.LoadTexture(string Path, Filter filterMode)
 * Modification.LoadSound(string Path)
+
+These methods should be accessed through a modification instance.
+Example: 
+`
+ModAPI.Modification Modification = new ModAPI.Modification("Test Item", "Brick");
+Sprite sprite = Modification.LoadSprite("ItemSprite.png", 10, FilterMode.Point);
+`
