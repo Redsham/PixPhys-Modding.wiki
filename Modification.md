@@ -1,22 +1,26 @@
-## Modification
-To add your item to the game, you need to create your own modification.
-To do this, you need to write the following code: `Modification Modification = new Modification("Test Item", "Brick");`
+## Adding a new modification item.
+Use this code:
+* `new Modification(string itemName, string originalItemName);`
 
+Example:
+* `Modification mod = new Modification("New brick", "Brick");` - Use this variable for the next functions.
 
-In the modification, you should pass the name of the object and the object on the basis of which it will be created (Must be in the original game). Note that you should create the modification in the "Main" method. Otherwise, you will fail.
+**Please note: you must create a new modification in the Main method.**
 
-## Modification tools
+## Loading custom files.
+To load **sprites**/**textures**/**sounds** you have to use a special methods:
+* `mod.LoadSprite(string Path, int PixelsPerUnit, Filter filterMode);`
+* `mod.LoadTexture(string Path, Filter filterMode);`
+* `mod.LoadSound(string Path);`
 
-To create a modification, you will definitely need to load textures, sprites, sounds. For this, the following methods were created:
-* Modification.LoadSprite(string Path, int PixelsPerUnit, Filter filterMode)
-* Modification.LoadTexture(string Path, Filter filterMode)
-* Modification.LoadSound(string Path)
-* Modification.CreatePhysicalObject(string name, Sprite sprite)
+Example:
+* `Sprite sprite = Modification.LoadSprite("TestSprite.png", 10, FilterMode.Point);`
 
-These methods should be accessed through a modification instance.
+## Spawning a new physical object.
+Use this code:
+* `mod.CreatePhysicalObject(string name, Sprite sprite);`
 
-Example: 
-`
-Modification Modification = new Modification("Test Item", "Brick");
-Sprite sprite = Modification.LoadSprite("ItemSprite.png", 10, FilterMode.Point);
-`
+This function returns the GameObject.
+
+Example:
+* `mod.CreatePhysicalObject("New spawned brick", mod.LoadSprite("TestSprite.png", 10, FilterMode.Point));`
