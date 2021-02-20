@@ -16,7 +16,7 @@ gameObject.GetComponent<PhysicalObject>().DefaultButtons.Add(new ContextMenuButt
 # ContextMenuButton
 Class:
 ```cs
-ContextMenuButton(string newTitle, Action newActions);
+ContextMenuButton(string newTitle, Action newAction);
 ```
 
 ### Example
