@@ -1,4 +1,4 @@
-##### > Part of [Connection System](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/Connection-System)  
+##### > Part of [Connection System](https://github.com/Azule-RS/PixPhys-Modding/wiki/Connection-System)  
 ***
 # General  
 ```C# 
