@@ -23,8 +23,8 @@ layer - layer
 obj - object, where connection will be create  
 ConnectionName - name of your connection
 localPos - position related to obj
-type - See [Connection System](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/Connection-System)  
-dataType - See [Connection System](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/Connection-System)  
+type - See [Connection System](https://github.com/Azule-RS/PixPhys-Modding/wiki/Connection-System)  
+dataType - See [Connection System](https://github.com/Azule-RS/PixPhys-Modding/wiki/Connection-System)  
 MaxConnections - max count of connections per object  
 MaxDistance - max distance before connection will break  
 It is very useful when you create mechanic parts.  
