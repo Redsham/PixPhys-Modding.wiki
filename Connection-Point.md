@@ -9,7 +9,7 @@ This is used for setting value of connection point.
 ```C#
 DisconnectAll()
 ```
-Just disconects any connection from connection point
+Just disconects any connection from connection point's HUD
 ```C#
 Connect(int ConnectionID)
 ```
