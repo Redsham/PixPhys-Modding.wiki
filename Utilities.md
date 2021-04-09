@@ -22,8 +22,8 @@ layer - layer
 ***
 `AddConnection(GameObject obj, string ConnectionName, Vector3 localPos, ConnectionType type, ConnectionDataType dataType, int MaxConnections = 128, float MaxDistance = 15f)`  
 obj - object, where connection will be create  
-ConnectionName - name of your connection
-localPos - position related to obj
+ConnectionName - name of your connection  
+localPos - position related to obj  
 type - See [Connection System](https://github.com/Azule-RS/PixPhys-Modding/wiki/Connection-System)  
 dataType - See [Connection System](https://github.com/Azule-RS/PixPhys-Modding/wiki/Connection-System)  
 MaxConnections - max count of connections per object  
