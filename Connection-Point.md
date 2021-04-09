@@ -4,11 +4,12 @@
 ```C# 
 SetValue(object _value)
 ``` 
-This is used for setting value of connection point. _value is anything you want, but I recomend you to keep it within ConnectionDataType.
+This is used for setting value of connection point.  
+`_value` is anything you want, but I recomend you to keep it within ConnectionDataType.  
 ```C#
 DisconnectAll()
 ```
-Just disconects any connection from connectionpoint
+Just disconects any connection from connection point
 ```C#
 Connect(int ConnectionID)
 ```
@@ -35,7 +36,7 @@ Sets all variables and sets active hud. (Constructor)
 ```C#
 SetActive(bool _bool)
 ```
-Activates or deactivates connectionPoint
+Activates or deactivates connectionPoint's HUD
 ```C#
 Update()
 ```
