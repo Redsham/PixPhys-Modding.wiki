@@ -23,5 +23,5 @@ but, you can create object inside your code by using this:
 ```C#
 physObject = ModItem.CreatePhysicalObject(string name, Sprite sprite); // And this will return gameObject, which you can use in your purposes
 ```
-# Data
+# Item
 See [SpawnableData](https://github.com/GeoPlayerRu/PixPhys-Unofficial-Wiki/wiki/SpawnableData-Class)
