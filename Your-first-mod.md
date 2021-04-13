@@ -11,7 +11,7 @@ So you've already created a folder where your mod will be stored, right? Now you
 - Image  
 
 Metafile is for compiler. It stores name of author, version and so on.  
-[More](https://github.com/Azule-RS/PixPhys-Modding-Rus/wiki/%D0%A4%D0%B0%D0%B9%D0%BB-ModData) про ModData.  
+[More](https://github.com/Azule-RS/PixPhys-Modding/wiki/ModData-file) about ModData.  
 
 C# Scripts in metafile are that scripts, that game compiles.
 
