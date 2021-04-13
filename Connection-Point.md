@@ -1,6 +1,15 @@
 ##### > Part of [Connection System](https://github.com/Azule-RS/PixPhys-Modding/wiki/Connection-System)  
 ***
-# General  
+# General   
+## Variables
+`Value_Bool` just a bool variable.  
+`Value_Color` just a color variable.  
+`Value_Float` just a float variable.  
+`Value_String` just a string variable.  
+`Value_Vector2` just a 2 Dimentional Vector variable.  
+## Action
+`OnValueChanged` - Action. Works when variable changes.
+## Functions
 ```C# 
 SetValue(object _value)
 ``` 
