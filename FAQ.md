@@ -19,3 +19,8 @@ The anwser is very simple. You create new ConnectionPoint variable and assigning
 ```C#
 ConnectionSystem.ConnectionPoint input1 = Utility.AddConnection(Instance,"Input1",Vector3.zero,ConnectionSystem.ConnectionDataType.Float);  
 ```
+### What is Action?
+Action is variable or function that is a bunch of code. To use Action you need this:
+```C#
+()=>{//Code}
+```
