@@ -37,5 +37,5 @@ count - idk
 `CalculateBreakForce(AnchoredJoint2D joint, float Strength, float referenceMass = 5f, float massInfluence = 1f)` is used for tools.  
 joint - anchored joint  
 strength - strenght of joint  
-referenceMass - idk  
-massInfluence - idk  
+referenceMass - mass that function expects  
+massInfluence - how much influence over result  
