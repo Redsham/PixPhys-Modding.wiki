@@ -1,4 +1,4 @@
-ModData is file that provides your mod to exist. .ModData and json are equivalent.
+ModData is file that provides your mod to exist. ModData and json are equivalent.
 So, ModData has this:
 ```json
 {
