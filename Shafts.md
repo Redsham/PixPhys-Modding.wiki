@@ -1,1 +1,1 @@
-TBC
+Shafts are introdused by ShaftPoint class  
