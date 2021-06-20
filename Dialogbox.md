@@ -7,7 +7,7 @@ To help you with output, DialogController allows you to get field content.
 `FieldKey` is field's single key content.  
 ## Misc
 `StartColor` is standard color of Dialog if type is color.  
-`main` I think is main dialogbox.  
+`main` is main dialogbox.  
 `IsAnyOpen`
 # Enum
 DialogController has enum named DialogType, that contains types of dialog. Here's list of them:
