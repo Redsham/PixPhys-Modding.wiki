@@ -8,11 +8,7 @@ public ShaftPoint ParentShaft;
 public List<ShaftPoint> ConnectedPoints = new List<ShaftPoint>();
 ```
 Torque is speed of rotation.
-
 Force is max speed of rotation.
-
 Drag is how fast torque will fall.
-
 ParentShaft is parentShaft.
-
 Connectedpoints are connectedShafts.
