@@ -15,4 +15,4 @@ Spawnable class doesn't have any special functions, but has many variables.
 ## Actions
 `SpawnAction` is main function analog of your gameobject.
 ## Bools
-`Deactivated` is bool that constains answer on "is deactivated?" question. 
+`Deactivated` This variable is responsible for the ability to disable the modification.
