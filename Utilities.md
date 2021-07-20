@@ -1,4 +1,4 @@
-### NOTE THAT ALL THEESE FUNCTIONS CAN BE CALLED ONLY IF YOU USE `Utility.`!
+### NOTE THAT ALL THEESE FUNCTIONS CAN BE CALLED ONLY IF YOU USE `Utility`!
 Utility has functions that used for utility things.  
 ***
 `GetAllChildrens(Transform trans)` is used for getting all children of object. Returns list of objects.  
