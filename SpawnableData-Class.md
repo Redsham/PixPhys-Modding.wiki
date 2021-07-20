@@ -7,7 +7,7 @@ Spawnable class doesn't have any special functions, but has many variables.
 `Description` contains description of your custom object.  
 `CategoryName` contains category of your custom object.
 ## Floats
-`ThumbnailRenderScale = 5f` I don't know what is this doing.
+`ThumbnailRenderScale = 5f` Required to create an item icon. (Cannot be used in mods)
 ## Vectors
 `ThubnailRenderOffset` same thing as `ThumbnailRenderScale`
 ## Sprites
